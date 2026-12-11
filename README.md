@@ -47,7 +47,7 @@ Calculadora web que proyecta tu salario anual en función de un aumento porcentu
 
 4. **Ejecuta la aplicación:**
    ```
-   streamlit run Main.py
+   streamlit run main.py
    ```
    - **Ejecución rapida en windows**  
          Si prefieres, puedes ejecutar la aplicación usando el archivo `Project Salary.bat` incluido en el proyecto.  
